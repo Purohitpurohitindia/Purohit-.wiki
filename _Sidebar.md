@@ -1,0 +1,1 @@
+![https://commons.m.wikimedia.org/wiki/File:Purohit_weightlifting.jpg](https://commons.m.wikimedia.org/wiki/File:Purohit_weightlifting.jpg)
